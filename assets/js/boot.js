@@ -1,0 +1,2 @@
+(function(){"use strict";var root=document.documentElement;var mode="auto";try{var saved=window.localStorage.getItem("sol-mode");if(saved==="morning"||saved==="afternoon"||saved==="evening"||saved==="auto")mode=saved;}catch(e){}
+var h=new Date().getHours();var auto=h>=5&&h<12?"morning":h>=12&&h<18?"afternoon":"evening";root.setAttribute("data-mode",mode);root.setAttribute("data-theme",mode==="auto"?auto:mode);root.classList.add("js");if(window.self!==window.top){root.classList.add("framed");try{window.top.location.replace(window.self.location.href);}catch(e){}}})();

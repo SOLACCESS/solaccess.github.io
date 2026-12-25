@@ -1,0 +1,10 @@
+Copyright (c) 2026 SOLAccess. All rights reserved.
+
+This repository and everything in it (code, text, designs, graphics and the
+simulation) is proprietary and confidential. No licence is granted to copy,
+modify, distribute, or use any part of it, including to train or evaluate
+machine-learning or AI models, without prior written permission from SOLAccess.
+
+Third-party material keeps its own licence:
+- Fonts Sora and Manrope: SIL Open Font License 1.1 (assets/fonts/OFL-sora.txt).
+- Map boundaries: geoBoundaries (CC BY 3.0) and Natural Earth (public domain).
